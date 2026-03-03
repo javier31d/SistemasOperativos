@@ -1,0 +1,12 @@
+ compila todo
+
+
+javac *.java
+una clase a la vez
+
+
+java PrioridadesApropiativo
+
+java PrioridadesNoApropiativo
+
+java RoundRobinNoApropiativo
